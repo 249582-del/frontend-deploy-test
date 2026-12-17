@@ -1,0 +1,192 @@
+/* =====================================================
+   ADD FOOD PAGE
+===================================================== */
+
+.add-food-page {
+  min-height: calc(100vh - 140px);
+  padding: 40px 20px;
+  background: #f8f9fa;
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.add-food-container {
+  max-width: 850px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.add-food-header {
+  margin-bottom: 30px;
+}
+
+.add-food-header h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #222;
+}
+
+.add-food-header p {
+  margin: 0;
+  color: #777;
+  font-size: 15px;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.add-food-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.add-food-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-food-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.add-food-group input,
+.add-food-group textarea,
+.add-food-group select {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 12px 14px;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-family: inherit;
+
+  outline: none;
+
+  transition: border-color 0.2s,
+              box-shadow 0.2s;
+}
+
+.add-food-group input {
+  height: 46px;
+}
+
+.add-food-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+
+/* =====================================================
+   FOCUS
+===================================================== */
+
+.add-food-group input:focus,
+.add-food-group textarea:focus,
+.add-food-group select:focus {
+  border-color: #ff6b35;
+
+  box-shadow:
+    0 0 0 3px rgba(255, 107, 53, 0.12);
+}
+
+
+/* =====================================================
+   TWO COLUMN ROW
+===================================================== */
+
+.add-food-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.add-food-button {
+  width: 100%;
+  height: 48px;
+
+  margin-top: 5px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #ff6b35;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.2s,
+              transform 0.2s;
+}
+
+.add-food-button:hover {
+  background: #e85a28;
+  transform: translateY(-1px);
+}
+
+.add-food-button:active {
+  transform: translateY(0);
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .add-food-page {
+    padding: 25px 15px;
+  }
+
+  .add-food-container {
+    padding: 25px 20px;
+  }
+
+  .add-food-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .add-food-header h1 {
+    font-size: 25px;
+  }
+}
